@@ -20,7 +20,7 @@
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC ## 🥉 Bronze Layer (Provided)
+# MAGIC ## 🥉 Bronze Layer
 # MAGIC
 # MAGIC The bronze layer contains raw data files in JSON format with **intentional data quality issues**. These are stored in Unity Catalog Volumes.
 # MAGIC
@@ -78,7 +78,7 @@
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC ## 🥈 Silver Layer (Your Task)
+# MAGIC ## 🥈 Silver Layer 
 # MAGIC
 # MAGIC Create cleaned and conformed tables in the `smart_grid_project.silver_schema` schema.
 # MAGIC
@@ -136,7 +136,7 @@
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC ## 🥇 Gold Layer (Your Task)
+# MAGIC ## 🥇 Gold Layer
 # MAGIC
 # MAGIC Create business intelligence tables in the `smart_grid_project.gold_schema` schema.
 # MAGIC
@@ -289,27 +289,3 @@
 # MAGIC    - Efficient transformations
 # MAGIC    - Comments and documentation
 
-# COMMAND ----------
-
-# MAGIC %md
-# MAGIC ## Tips and Best Practices
-# MAGIC
-# MAGIC 1. **Start with Bronze to Silver**: Focus on cleaning one table at a time
-# MAGIC 2. **Test Incrementally**: Verify each transformation step
-# MAGIC 3. **Handle Edge Cases**: NULL values, empty strings, extreme values
-# MAGIC 4. **Use Rescued Data**: Check `_rescued_data` column for malformed records
-# MAGIC 5. **Optimize Joins**: Use broadcast joins for small dimension tables
-# MAGIC 6. **Partition Strategically**: Partition fact tables by date for better performance
-# MAGIC 7. **Document Assumptions**: Note any business logic decisions
-# MAGIC 8. **Validate Results**: Check record counts and sample data after each step
-# MAGIC
-# MAGIC ## Resources
-# MAGIC
-# MAGIC - [Databricks Auto Loader Documentation](https://docs.databricks.com/ingestion/auto-loader/index.html)
-# MAGIC - [Delta Lake Documentation](https://docs.delta.io/)
-# MAGIC - [PySpark SQL Functions](https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/functions.html)
-# MAGIC - [Medallion Architecture](https://www.databricks.com/glossary/medallion-architecture)
-# MAGIC
-# MAGIC ---
-# MAGIC
-# MAGIC
